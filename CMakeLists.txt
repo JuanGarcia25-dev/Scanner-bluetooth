@@ -1,0 +1,5 @@
+# The following lines must be in this order
+cmake_minimum_required(VERSION 3.16)
+
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(detector-bluetooth)
